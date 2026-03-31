@@ -9,6 +9,10 @@ public class LoggingDecorator extends NotifierDecorator {
     @Override
     public void send(String message) {
         // TODO:
+        System.out.println("LOG: "+message);
+        super.send(message);
+
+
         // 1. Log the message BEFORE sending
         // 2. Call parent behavior
     }

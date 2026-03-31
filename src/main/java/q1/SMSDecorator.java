@@ -9,6 +9,8 @@ public class SMSDecorator extends NotifierDecorator {
     @Override
     public void send(String message) {
         // TODO:
+        super.send(message);
+        System.out.println("Sending SMS: "+message);
         // 1. Call parent behavior
         // 2. Add SMS sending functionality
     }

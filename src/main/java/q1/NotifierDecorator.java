@@ -10,6 +10,7 @@ public abstract class NotifierDecorator implements Notifier {
 
     @Override
     public void send(String message) {
+        notifier.send(message);
         // TODO: Delegate the call to the wrapped object
     }
 }
